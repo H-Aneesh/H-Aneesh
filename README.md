@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./galaxy-banner.png" width="100%" />
+</p>
 # Hey there! 👋 I'm H Aneesh
 
 ### 🎓 ECE Engineering Student | Tech Enthusiast | Curious Mind
