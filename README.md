@@ -1,14 +1,12 @@
-\<h1 align="center">Hey there! 👋 I'm H Aneesh\</h1>
+# Hey there! 👋 I'm H Aneesh
 
-\<h3 align="center">ECE Engineering Student | Tech Enthusiast | Curious Mind\</h3>
+### 🎓 ECE Engineering Student | Tech Enthusiast | Curious Mind
 
-\<p align="center">
-&#x20; 🚀 Exploring technology, electronics and the universe.
-\</p>
+🚀 Exploring technology, electronics and the universe.
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 - 🎓 First-year Electronics & Communication Engineering student.
 - 💻 Exploring programming, electronics and computer technology.
@@ -17,7 +15,7 @@
 - 🧠 I love questioning things and exploring ideas beyond the syllabus.
 - 🌱 Currently learning and building my technical foundation.
 
-### 🔭 My Interests
+## 🔭 My Interests
 
 - ⚡ Electronics & Embedded Systems
 - 💻 Programming & Software Development
@@ -25,12 +23,12 @@
 - 🏎️ Motorsport Technology
 - 🔬 Science and Innovation
 
-### 🎯 My Goal
+## 🎯 My Goal
 
 To turn curiosity into knowledge, knowledge into skills, and skills into something meaningful.
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Stay curious. Keep questioning. Never stop exploring."\</i>
-\</p>
+<p align="center">
+  **Stay curious. Keep questioning. Never stop exploring.**
+</p>
