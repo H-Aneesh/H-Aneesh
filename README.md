@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./galaxy-banner.png" width="100%" />
+  <img src="./GitHub Banner.png" width="100%" />
 </p>
 # Hey there! 👋 I'm H Aneesh
 
