@@ -1,15 +1,16 @@
 <p align="center">
-  <img src="./GitHub Banner.png" width="100%" />
+  <img src="./GitHub%20Banner.png" width="100%" />
 </p>
-# Hey there! 👋 I'm H Aneesh
 
-### 🎓 ECE Engineering Student | Tech Enthusiast | Curious Mind
+<h1 align="center">Hey there! 👋 I'm H Aneesh</h1>
 
-🚀 Exploring technology, electronics and the universe.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=9D7BFF&center=true&vCenter=true&width=550&lines=ECE+Engineering+Student;Exploring+Electronics+%26+Technology;Curious+About+Space+%26+Physics;Motorsport+Enthusiast" />
+</p>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍🚀 About Me
 
 - 🎓 First-year Electronics & Communication Engineering student.
 - 💻 Exploring programming, electronics and computer technology.
@@ -18,7 +19,25 @@
 - 🧠 I love questioning things and exploring ideas beyond the syllabus.
 - 🌱 Currently learning and building my technical foundation.
 
-## 🔭 My Interests
+---
+
+## 🛠️ Technical Skills
+
+### Programming & Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,python,javascript,rust,html,css,mysql" />
+</p>
+
+### Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+## 🌌 My Interests
 
 - ⚡ Electronics & Embedded Systems
 - 💻 Programming & Software Development
@@ -26,12 +45,34 @@
 - 🏎️ Motorsport Technology
 - 🔬 Science and Innovation
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=H-Aneesh&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=H-Aneesh&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
 ## 🎯 My Goal
 
 To turn curiosity into knowledge, knowledge into skills, and skills into something meaningful.
 
 ---
 
+<h3 align="center">
+  "Somewhere, something incredible is waiting to be known."
+</h3>
+
 <p align="center">
-  **Stay curious. Keep questioning. Never stop exploring.**
+  🌌 Keep Exploring • Keep Building • Keep Learning
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6C63FF&height=100&section=footer" />
 </p>
