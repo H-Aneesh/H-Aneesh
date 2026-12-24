@@ -26,7 +26,7 @@
 ### Programming & Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,python,javascript,rust,html,css,mysql,arduino" />
+  <img src="https://skillicons.dev/icons?i=c,python,javascript,nodejs,rust,html,css,mysql,arduino" />
 </p>
 
 ### Tools & Platforms
