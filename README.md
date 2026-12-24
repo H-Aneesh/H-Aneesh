@@ -26,7 +26,7 @@
 ### Programming & Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,python,javascript,rust,html,css,mysql" />
+  <img src="https://skillicons.dev/icons?i=c,python,javascript,rust,html,css,mysql,arduino" />
 </p>
 
 ### Tools & Platforms
@@ -75,4 +75,7 @@ To turn curiosity into knowledge, knowledge into skills, and skills into somethi
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6C63FF&height=100&section=footer" />
+</p>
+<p align="center">
+  Thanks for visiting my profile! ⭐
 </p>
