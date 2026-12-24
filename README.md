@@ -24,15 +24,34 @@
 ## 🛠️ Technical Skills
 
 ### Programming & Development
+#### Software
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,python,javascript,nodejs,rust,html,css,mysql,arduino" />
+  <img src="https://skillicons.dev/icons?i=c,python,javascript,nodejs,rust,html,css,mysql,react,supabase" />
+</p>
+
+#### Hardware
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
 </p>
 
 ### Tools & Platforms
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,matlab" />
+</p>
+
+### OS
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=windows,linux,kali" />
+</p>
+
+### Social
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=discord,gmail,linkedin,instagram" />
 </p>
 
 ---
@@ -56,6 +75,7 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=H-Aneesh&theme=tokyonight&hide_border=true" />
 </p>
+better looking stats than this
 
 ---
 
