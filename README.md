@@ -1,4 +1,4 @@
-# 🌌 H Aneesh | Dream • Code • Explore
+# 🌌 Hi, I am H Aneesh
 
 <div align="center">
 
