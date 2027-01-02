@@ -1,8 +1,7 @@
-# 🌌 Hi, I am H Aneesh
-
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/H-Aneesh/H-Aneesh/main/GitHub_Banner.png" width="100%" alt="Dream Code Explore cosmic pixel art banner"/>
+<img src="https://raw.githubusercontent.com/H-Aneesh/H-Aneesh/main/H-Aneesh.svg"
+     width="100%"
+     alt="Animated Software Hardware Building banner"/>
 
 # 🌿 Hey there! I'm H Aneesh
 
@@ -109,6 +108,5 @@ To turn curiosity into knowledge, knowledge into skills, and skills into somethi
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:163A2A,100:39D353&height=120&section=footer" width="100%" alt="Green wave footer"/>
-
+<img src="https://raw.githubusercontent.com/H-Aneesh/H-Aneesh/main/GitHub_Banner.png" width="100%" alt="Dream Code Explore cosmic pixel art banner"/>
 </div>
