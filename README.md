@@ -3,7 +3,7 @@
      width="100%"
      alt="Animated Software Hardware Building banner"/>
 
-# 🌿 Hey there! I'm H Aneesh
+#  ✨Hey there! I'm H Aneesh✨
 
 ### ECE Engineering Student | Curious Mind | Future Builder
 
